@@ -20,8 +20,7 @@ Use this template when you complete a problem. Create a new file under `log/` or
 Date: YYYY-MM-DD
 Problem: #<number> — <Problem Name>
 Difficulty: Easy / Medium / Hard
-Solution: `solutions/<number>-<slug>/` or file link
-Notes: Short notes, approach, pitfalls, time spent
+file: file link - the solution file and the notes file
 ----
 
 Progress tracking (example)
